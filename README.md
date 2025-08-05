@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ✨ Esenciales Doris - Catálogo Web y Sistema de Pedidos
 
-## Getting Started
+![Esenciales Doris](https://via.placeholder.com/1200x630.png/DB2777/FFFFFF?text=Esenciales%20Doris)
 
-First, run the development server:
+Este es el repositorio oficial del sitio web de **Esenciales Doris**, una tienda en línea moderna y rápida construida con un stack de tecnologías de vanguardia. El sitio permite a los clientes explorar un catálogo de productos, añadirlos a un carrito de compras y finalizar pedidos, los cuales se gestionan a través de Firebase.
 
+El proyecto está diseñado para ser desplegado íntegramente en la **capa gratuita de Firebase (Firebase Hosting y Firestore)**.
+
+---
+
+## 🚀 Tecnologías Utilizadas
+
+- **Framework Frontend:** [Next.js](https://nextjs.org/) (con App Router)
+- **Lenguaje:** JavaScript
+- **Estilos:** [Tailwind CSS](https://tailwindcss.com/)
+- **Base de Datos:** [Firebase Firestore](https://firebase.google.com/docs/firestore) (NoSQL en la nube)
+- **Hosting:** [Firebase Hosting](https://firebase.google.com/docs/hosting)
+- **Componentes y UI:**
+    - Notificaciones "Toast": [React Hot Toast](https://react-hot-toast.com/)
+    - Carrusel de Imágenes: [Swiper.js](https://swiperjs.com/)
+    - Íconos: [Heroicons](https://heroicons.com/)
+
+---
+
+## 📋 Prerrequisitos
+
+Antes de comenzar, asegúrate de tener instalado:
+
+- [Node.js](https://nodejs.org/) (versión 18.x o superior)
+- [npm](https://www.npmjs.com/) (generalmente viene con Node.js)
+- [Firebase CLI](https://firebase.google.com/docs/cli) (herramientas de línea de comandos de Firebase)
+
+Para instalar Firebase CLI globalmente, ejecuta:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+npm install -g firebase-tools
